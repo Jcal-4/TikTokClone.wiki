@@ -1,1 +1,1 @@
-![](https://github.com/JairoCal/TikTokClone/blob/main/WikiImages/Screen%20Shot%202021-05-03%20at%203.36.43%20PM.png)
+![](https://github.com/JairoCal/TikTokClone/blob/main/WikiImages/DatabaseSchema.png)
