@@ -9,7 +9,7 @@
 # Videos
 - User can upload videos and assign them under a specific category
 - User can see all videos under a specific category
-- User has the ability to comment on any video
+- User has the ability to comment on any video and delete their comment
 - User has the ability to like any video increasing its rating
 
 # Stretch Goals
