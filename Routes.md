@@ -4,7 +4,7 @@
 - `/signup` -> signup page
 - `/inbox` -> all mail
 - `/VideoUpload` -> upload a video
-- `/<user_name>` -> users profile
+- `/profile/<user_name>` -> users profile
 
 ---------------------
 
